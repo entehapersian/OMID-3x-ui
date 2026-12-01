@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   build-and-push:
-    runs-on: ubuntu-24.04
+    runs-on: runcloud-standard-4
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
